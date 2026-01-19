@@ -1,0 +1,276 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    padding-bottom: 48px;
+    padding-left: 80px;
+    padding-right: 80px;
+
+}
+
+.nav-links {
+    gap: 32px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.92px;
+    text-transform: uppercase;
+    color: #83888F;
+}
+
+.first-section {
+    background-image: url(images/bgimage1.jpg);
+    background-repeat: no-repeat;
+    height: 600px;
+    margin-left: 79px;
+    margin-right: 80px;
+    margin-bottom: 92px;
+    
+    
+    
+}
+
+.first-section .content {
+    padding-top: 117px;
+    padding-bottom: 116px;
+    padding-left: 85px;
+}
+
+
+
+.first-section .content h1 {
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 72px;
+    color: #FEFCF7;
+    margin-bottom: 32px;
+
+}
+
+.first-section .content p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #FEFCF7;
+    margin-bottom: 56px;
+    
+}
+
+
+.first-section .content button {
+    background-color: #0E8784;
+    padding-top: 15px;
+    padding-bottom: 16px;
+    padding-left: 31px;
+    padding-right: 31px;
+    border-radius: 6px;
+    color: #FEFCF7;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 25px;
+    
+}
+
+
+
+.second-section {
+    background-image: url(images/bgimage2.png);
+    background-repeat: no-repeat;
+    height: 577px;
+    margin-bottom: 319px;
+    position: relative;
+    margin-left: 79px;
+    
+    
+
+}
+
+.second-section .context {
+    text-align: center;
+    padding-top: 100px;
+    padding-right: 370px;
+    padding-left: 370px;
+    margin-bottom:86px;
+}
+
+.second-section .context h2 {
+    color:#FEFCF7;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    margin-bottom: 32px;
+    
+}
+
+.second-section .context p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #FEFCF7;
+    
+}
+
+.second-section .cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    position: absolute;
+    padding-left: 85px;
+    padding-right: 85px;
+}
+
+.second-section .cards .first-card .first-image {
+    padding-top: 72px;
+    padding-left: 136px;
+    padding-right: 143px;
+    padding-bottom: 56px;
+}
+
+.second-section .cards .first-card {
+    background-color: #0E8784;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+    
+}
+
+.second-section .cards .first-card h3 {
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    color: #FEFCF7;
+    margin-bottom: 24px;
+    
+}
+
+.second-section .cards .first-card p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 48px;
+    color: #FEFCF7;
+}
+
+
+
+.second-section .cards .second-card .second-image {
+    padding-top: 72px;
+    padding-left: 136px;
+    padding-right: 143px;
+    padding-bottom: 56px;
+}
+
+.second-section .cards .second-card {
+    background-color: #0E8784;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+    
+}
+
+
+.second-section .cards .second-card h3 {
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    color: #FEFCF7;
+    margin-bottom: 24px;
+    
+}
+
+.second-section .cards .second-card p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 48px;
+    color: #FEFCF7;
+}
+
+
+
+
+
+.second-section .cards .third-card .third-image{
+    padding-top: 72px;
+    padding-left: 136px;
+    padding-right: 143px;
+    padding-bottom: 56px;
+}
+
+.second-section .cards .third-card {
+    background-color: #0E8784;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+}
+
+.second-section .cards .third-card h3 {
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    color: #FEFCF7;
+    margin-bottom: 24px;
+    
+}
+
+.second-section .cards .third-card p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 48px;
+    color: #FEFCF7;
+}
+
+
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 80px;
+    padding-right: 80px;
+    background-color: #2C343E;
+    margin-bottom: 88px;
+    padding-top: 47px;
+    padding-bottom: 47px;
+    
+}
+
+.footer-logo {
+    
+}
+
+
+
+.social-links {
+    padding-right: 85px;
+    gap:24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.logo-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-link {
+    color:#83888F;
+    font-weight: 700;
+    text-decoration: none;
+}
